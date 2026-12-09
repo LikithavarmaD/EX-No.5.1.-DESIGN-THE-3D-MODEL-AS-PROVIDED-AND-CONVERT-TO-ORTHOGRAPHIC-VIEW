@@ -45,8 +45,12 @@ To create orthographic view of given 3D model
 
 
 ## INPUT
+<img width="385" height="263" alt="image" src="https://github.com/user-attachments/assets/6a4c3d4f-6aa4-41f4-8f87-b981c5c0168b" />
+
 
 ## OUTPUT
+<img width="527" height="374" alt="image" src="https://github.com/user-attachments/assets/505f8412-e634-40de-b63f-06ca72e4a4c5" />
+
 
 
 ## RESULT:
